@@ -1,0 +1,114 @@
+{
+  "label_caries": {
+    "total_positives": 482,
+    "direct_rows_total": 0,
+    "direct_rows_pos": 0,
+    "direct_rows_neg": 0,
+    "direct_term_counts": {},
+    "proxy_rows_total": 83,
+    "proxy_rows_pos": 44,
+    "proxy_rows_neg": 39,
+    "proxy_term_counts": {
+      "cavity": 55,
+      "cavities": 22,
+      "decay": 4,
+      "decayed": 3
+    }
+  },
+  "label_gingivitis": {
+    "total_positives": 594,
+    "direct_rows_total": 63,
+    "direct_rows_pos": 4,
+    "direct_rows_neg": 59,
+    "direct_term_counts": {
+      "gingival inflammation": 63
+    },
+    "proxy_rows_total": 552,
+    "proxy_rows_pos": 451,
+    "proxy_rows_neg": 101,
+    "proxy_term_counts": {
+      "bleeding on probing": 259,
+      "gingival redness": 240,
+      "gingival swelling": 118,
+      "gingival bleeding": 99,
+      "bleeding gums": 84,
+      "gum bleeding": 38,
+      "swollen gums": 11
+    }
+  },
+  "label_malocclusion": {
+    "total_positives": 2041,
+    "direct_rows_total": 0,
+    "direct_rows_pos": 0,
+    "direct_rows_neg": 0,
+    "direct_term_counts": {},
+    "proxy_rows_total": 1857,
+    "proxy_rows_pos": 1330,
+    "proxy_rows_neg": 527,
+    "proxy_term_counts": {
+      "overbite": 1327,
+      "crowding": 1215,
+      "spacing": 430,
+      "class ii": 185,
+      "crossbite": 183,
+      "open bite": 122,
+      "class i": 111,
+      "class iii": 56,
+      "malalignment": 47,
+      "deep bite": 10,
+      "underbite": 7,
+      "angle class": 2,
+      "malaligned": 1
+    }
+  },
+  "label_pulpitis": {
+    "total_positives": 183,
+    "direct_rows_total": 0,
+    "direct_rows_pos": 0,
+    "direct_rows_neg": 0,
+    "direct_term_counts": {},
+    "proxy_rows_total": 49,
+    "proxy_rows_pos": 24,
+    "proxy_rows_neg": 25,
+    "proxy_term_counts": {
+      "pulp exposure": 26,
+      "spontaneous pain": 21,
+      "thermal sensitivity": 4
+    }
+  },
+  "label_tooth_loss": {
+    "total_positives": 119,
+    "direct_rows_total": 15,
+    "direct_rows_pos": 3,
+    "direct_rows_neg": 12,
+    "direct_term_counts": {
+      "missing teeth": 12,
+      "missing tooth": 2,
+      "teeth missing": 1
+    },
+    "proxy_rows_total": 158,
+    "proxy_rows_pos": 71,
+    "proxy_rows_neg": 87,
+    "proxy_term_counts": {
+      "missing": 149,
+      "extracted": 10,
+      "absent teeth": 2,
+      "absent tooth": 1
+    }
+  },
+  "label_tooth_structure_loss": {
+    "total_positives": 139,
+    "direct_rows_total": 0,
+    "direct_rows_pos": 0,
+    "direct_rows_neg": 0,
+    "direct_term_counts": {},
+    "proxy_rows_total": 107,
+    "proxy_rows_pos": 30,
+    "proxy_rows_neg": 77,
+    "proxy_term_counts": {
+      "wear": 49,
+      "defect": 48,
+      "fracture": 19
+    }
+  }
+}

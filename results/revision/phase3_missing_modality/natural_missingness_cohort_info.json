@@ -1,0 +1,20 @@
+{
+  "n_visits": 671,
+  "n_unique_patients": 432,
+  "label_positives": {
+    "label_caries": 75,
+    "label_gingivitis": 210,
+    "label_malocclusion": 87,
+    "label_pulpitis": 41,
+    "label_tooth_loss": 29,
+    "label_tooth_structure_loss": 126
+  },
+  "label_prevalence_pct": {
+    "label_caries": 11.18,
+    "label_gingivitis": 31.3,
+    "label_malocclusion": 12.97,
+    "label_pulpitis": 6.11,
+    "label_tooth_loss": 4.32,
+    "label_tooth_structure_loss": 18.78
+  }
+}

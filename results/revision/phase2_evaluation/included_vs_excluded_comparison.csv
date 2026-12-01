@@ -1,0 +1,16 @@
+category,feature,included_n,included_summary,excluded_n,excluded_summary,p_value
+continuous,age,4001,"mean=24.60 (SD=16.86), median=17.0 [IQR 12.0–34.0]",4440,"mean=41.19 (SD=19.19), median=41.0 [IQR 26.0–56.2]",0.0
+continuous,six_label_count,4195,"mean=0.85 (SD=0.55), median=1.0 [IQR 1.0–1.0]",4580,"mean=0.82 (SD=0.56), median=1.0 [IQR 0.0–1.0]",0.023602423726463373
+continuous,n_photos,4195,"mean=7.22 (SD=2.85), median=8.0 [IQR 6.0–8.0]",4580,"mean=4.29 (SD=2.79), median=4.0 [IQR 2.0–6.0]",0.0
+continuous,n_radiographs,4195,"mean=1.89 (SD=0.64), median=2.0 [IQR 2.0–2.0]",4580,"mean=0.03 (SD=0.23), median=0.0 [IQR 0.0–0.0]",0.0
+continuous,n_text_fields_present,4195,"mean=3.29 (SD=0.82), median=3.0 [IQR 3.0–4.0]",4580,"mean=3.16 (SD=1.00), median=3.0 [IQR 3.0–4.0]",0.0006021441654789846
+continuous,text_word_count,4195,"mean=61.27 (SD=37.06), median=50.0 [IQR 31.0–95.0]",4580,"mean=50.93 (SD=29.02), median=47.0 [IQR 32.0–63.0]",5.006775847817213e-19
+diagnosis_prevalence,Caries,4195,482 (11.49%),4580,473 (10.33%),0.08687039226342515
+diagnosis_prevalence,Gingivitis,4195,594 (14.16%),4580,"1,393 (30.41%)",1.3279259477666235e-73
+diagnosis_prevalence,Malocclusion,4195,"2,041 (48.65%)",4580,547 (11.94%),3.87234251953336e-310
+diagnosis_prevalence,Pulpitis,4195,183 (4.36%),4580,260 (5.68%),0.005769695453733839
+diagnosis_prevalence,Tooth Loss,4195,119 (2.84%),4580,190 (4.15%),0.0010673735659780758
+diagnosis_prevalence,Tooth Structure Loss,4195,139 (3.31%),4580,903 (19.72%),4.233532922814055e-124
+diagnosis_prevalence,has_six_label,4195,"3,228 (76.95%)",4580,"3,413 (74.52%)",0.008676913351343716
+categorical,gender,4195,Female: 1854 (44.2%); Male: 1233 (29.4%); Missing: 1108 (26.4%),4580,Female: 2092 (45.7%); Male: 1399 (30.5%); Missing: 1089 (23.8%),0.017313060740638944
+categorical,split,4195,test: 633 (15.1%); train: 2935 (70.0%); validation: 627 (14.9%),4580,test: 683 (14.9%); train: 3194 (69.7%); validation: 703 (15.3%),0.8623285372775419

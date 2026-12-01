@@ -1,0 +1,8 @@
+scenario,display_name,fusion_dim,total_params,trainable_params,frozen_params,matches_saved_total,matches_saved_trainable,photo_backbone_total,photo_backbone_trainable,photo_cbam_params,photo_projection_params,radio_backbone_total,radio_backbone_trainable,radio_cbam_params,radio_projection_params,text_encoder_total,text_encoder_trainable,text_norm_params,gpmb_scale_params,classifier_params
+image_only,Photograph Only (P),128,24595496,19403752,5191744,True,True,23508032,18316288,524386,562304,0,0,0,0,0,0,0,0,774
+xray_only,Radiograph Only (R),128,24595496,19403752,5191744,True,True,0,0,0,0,23508032,18316288,524386,562304,0,0,0,0,774
+image_xray,Photograph + Radiograph (P+R),384,49191754,38808266,10383488,True,True,23508032,18316288,524386,562304,23508032,18316288,524386,562304,0,0,0,0,2310
+text_only,Clinical Text Only (T),768,66369030,21269766,45099264,True,True,0,0,0,0,0,0,0,0,66362880,21263616,1536,0,4614
+image_text,Photograph + Text (P+T),896,90964648,40673640,50291008,True,True,23508032,18316288,524386,562304,0,0,0,0,66362880,21263616,1536,128,5382
+text_xray,Radiograph + Text (R+T),896,90964648,40673640,50291008,True,True,0,0,0,0,23508032,18316288,524386,562304,66362880,21263616,1536,128,5382
+full_multimodal,Full Multimodal (P+R+T),1152,115561034,60078282,55482752,True,True,23508032,18316288,524386,562304,23508032,18316288,524386,562304,66362880,21263616,1536,256,6918

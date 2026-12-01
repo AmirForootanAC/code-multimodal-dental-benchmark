@@ -1,0 +1,92 @@
+{
+  "backup_found": true,
+  "complete_case_rows_modified_by_sanitization": 427,
+  "modified_fields_containing_negation_cue": 189,
+  "full_dataset_visits_emptied_by_sanitization": 0,
+  "examples": [
+    {
+      "field": "examination",
+      "labels": [
+        "caries",
+        "pulpitis",
+        "tooth_structure_loss"
+      ],
+      "before": "Tooth 48 shows mesial impaction with carious lesions on contacting surfaces. Tooth 47 has a distal carious defect with cold sensitivity but no percussion pain, gingival inflammation, or mobility. Tooth 18 is buccally displaced with occlusal caries. Tooth 16 has a fractured enamel–dentin area with exposed dentin, negative cold and percussion tests, healthy gingiva, and no mobility.",
+      "after": "Tooth 48 shows mesial impaction with on contacting surfaces. Tooth 47 has a distal defect with cold sensitivity but no percussion pain, gingival inflammation, or mobility. Tooth 18 is buccally displaced with occlusal . Tooth 16 has a fractured enamel–dentin area with exposed dentin, negative cold and percussion tests, healthy gingiva, and no mobility."
+    },
+    {
+      "field": "chief_complaint",
+      "labels": [
+        "caries"
+      ],
+      "before": "The patient reports partial tooth loss in the upper left posterior region.",
+      "after": "The patient reports partial in the upper left posterior region."
+    },
+    {
+      "field": "present_illness",
+      "labels": [
+        "caries"
+      ],
+      "before": "Two days ago, the patient experienced partial tooth loss while biting hard food. There is occasional sensitivity to acidic or sweet foods. Approximately 20 years ago, the tooth received a filling at an external clinic, details unknown. No spontaneous pain or other significant discomfort reported.",
+      "after": "Two days ago, the patient experienced partial while biting hard food. There is occasional sensitivity to acidic or sweet foods. Approximately 20 years ago, the tooth received a filling at an external clinic, details unknown. No spontaneous pain or other significant discomfort reported."
+    },
+    {
+      "field": "chief_complaint",
+      "labels": [
+        "caries"
+      ],
+      "before": "The patient was referred from orthodontics due to caries on both posterior teeth for three months.",
+      "after": "The patient was referred from orthodontics due to on both posterior teeth for three months."
+    },
+    {
+      "field": "present_illness",
+      "labels": [
+        "caries"
+      ],
+      "before": "The patient reports caries on both sides of the posterior teeth and seeks treatment.",
+      "after": "The patient reports on both sides of the posterior teeth and seeks treatment."
+    },
+    {
+      "field": "examination",
+      "labels": [
+        "caries"
+      ],
+      "before": "Teeth 36, 37, 46, 47 show occlusal and buccal caries reaching the middle dentin layer, with normal cold and heat tests. Teeth 11, 12, 13, 21, 22, 23 show demineralization of enamel at the cervical labial area with soft probing, and normal cold and heat tests.",
+      "after": "Teeth 36, 37, 46, 47 show occlusal and buccal reaching the middle dentin layer, with normal cold and heat tests. Teeth 11, 12, 13, 21, 22, 23 show demineralization of enamel at the cervical labial area with soft probing, and normal cold and heat tests."
+    },
+    {
+      "field": "examination",
+      "labels": [
+        "caries"
+      ],
+      "before": "Teeth 15 and 16 are temporarily sealed with no soft tissue abnormalities. Tooth 14 is missing, with normal mucosa in the edentulous area and normal occlusal-gingival distance. Tooth 13 shows brown discoloration on mesial and distal surfaces, with soft probing, yellow color, negative percussion, and depth reaching the dentin layer.",
+      "after": "Teeth 15 and 16 are temporarily sealed with no soft tissue abnormalities. Tooth 14 is missing, with normal mucosa in the area and normal occlusal-gingival distance. Tooth 13 shows brown discoloration on mesial and distal surfaces, with soft probing, yellow color, negative percussion, and depth reaching the dentin layer."
+    },
+    {
+      "field": "examination",
+      "labels": [
+        "caries"
+      ],
+      "before": "Teeth 17, 26, 27, 36, 47 show black occlusal pit and fissure caries, with probe catching, negative cold test, and negative percussion.",
+      "after": "Teeth 17, 26, 27, 36, 47 show black occlusal pit and fissure , with probe catching, negative cold test, and negative percussion."
+    },
+    {
+      "field": "examination",
+      "labels": [
+        "caries",
+        "pulpitis"
+      ],
+      "before": "Tooth 47 is temporarily sealed. Tooth 37 shows proximal caries reaching deep dentin, with pain on cold and heat testing.",
+      "after": "Tooth 47 is temporarily sealed. Tooth 37 shows proximal reaching deep dentin, with pain on cold and heat testing."
+    },
+    {
+      "field": "chief_complaint",
+      "labels": [
+        "caries",
+        "pulpitis"
+      ],
+      "before": "The patient reports caries on both lower posterior teeth for several months.",
+      "after": "The patient reports on both lower posterior teeth for several months."
+    }
+  ]
+}

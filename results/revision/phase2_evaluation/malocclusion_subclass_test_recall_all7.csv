@@ -1,0 +1,22 @@
+scenario,display_name,subclass,n_test_visits,detected_tp,recall_sensitivity
+image_only,Photograph Only (P),Class I,40,36,0.9
+image_only,Photograph Only (P),Class II,204,179,0.8774509803921569
+image_only,Photograph Only (P),Class III,58,40,0.6896551724137931
+xray_only,Radiograph Only (R),Class I,40,35,0.875
+xray_only,Radiograph Only (R),Class II,204,182,0.8921568627450981
+xray_only,Radiograph Only (R),Class III,58,40,0.6896551724137931
+image_xray,Photograph + Radiograph (P+R),Class I,40,37,0.925
+image_xray,Photograph + Radiograph (P+R),Class II,204,189,0.9264705882352942
+image_xray,Photograph + Radiograph (P+R),Class III,58,43,0.7413793103448276
+text_only,Clinical Text Only (T),Class I,40,36,0.9
+text_only,Clinical Text Only (T),Class II,204,195,0.9558823529411765
+text_only,Clinical Text Only (T),Class III,58,52,0.896551724137931
+image_text,Photograph + Text (P+T),Class I,40,38,0.95
+image_text,Photograph + Text (P+T),Class II,204,196,0.9607843137254902
+image_text,Photograph + Text (P+T),Class III,58,49,0.8448275862068966
+text_xray,Radiograph + Text (R+T),Class I,40,38,0.95
+text_xray,Radiograph + Text (R+T),Class II,204,195,0.9558823529411765
+text_xray,Radiograph + Text (R+T),Class III,58,53,0.9137931034482759
+full_multimodal,Full Multimodal (P+R+T),Class I,40,39,0.975
+full_multimodal,Full Multimodal (P+R+T),Class II,204,193,0.946078431372549
+full_multimodal,Full Multimodal (P+R+T),Class III,58,54,0.9310344827586207

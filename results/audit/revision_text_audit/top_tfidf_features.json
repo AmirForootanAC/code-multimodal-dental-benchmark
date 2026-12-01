@@ -1,0 +1,1124 @@
+{
+  "all_four_fields": {
+    "label_caries": [
+      {
+        "term": "dentin",
+        "weight": 3.4136
+      },
+      {
+        "term": "36",
+        "weight": 3.1958
+      },
+      {
+        "term": "occlusal",
+        "weight": 3.1341
+      },
+      {
+        "term": "cold",
+        "weight": 2.7217
+      },
+      {
+        "term": "negative",
+        "weight": 2.2566
+      },
+      {
+        "term": "probing",
+        "weight": 2.0623
+      },
+      {
+        "term": "check",
+        "weight": 1.9587
+      },
+      {
+        "term": "17",
+        "weight": 1.8965
+      },
+      {
+        "term": "percussion",
+        "weight": 1.8621
+      },
+      {
+        "term": "check up",
+        "weight": 1.7386
+      },
+      {
+        "term": "tooth",
+        "weight": 1.7117
+      },
+      {
+        "term": "37",
+        "weight": 1.6543
+      },
+      {
+        "term": "dark",
+        "weight": 1.5993
+      },
+      {
+        "term": "teeth 36",
+        "weight": 1.5971
+      },
+      {
+        "term": "months routine",
+        "weight": 1.5532
+      }
+    ],
+    "label_gingivitis": [
+      {
+        "term": "calculus",
+        "weight": 4.7182
+      },
+      {
+        "term": "gingival",
+        "weight": 3.4516
+      },
+      {
+        "term": "bleeding",
+        "weight": 3.3862
+      },
+      {
+        "term": "swelling",
+        "weight": 2.3382
+      },
+      {
+        "term": "pigmentation",
+        "weight": 2.0829
+      },
+      {
+        "term": "gingival redness",
+        "weight": 1.81
+      },
+      {
+        "term": "redness",
+        "weight": 1.7711
+      },
+      {
+        "term": "redness and",
+        "weight": 1.7246
+      },
+      {
+        "term": "several months",
+        "weight": 1.7096
+      },
+      {
+        "term": "loss",
+        "weight": 1.7077
+      },
+      {
+        "term": "index",
+        "weight": 1.6818
+      },
+      {
+        "term": "cleaning",
+        "weight": 1.6664
+      },
+      {
+        "term": "on",
+        "weight": 1.648
+      },
+      {
+        "term": "surfaces",
+        "weight": 1.6251
+      },
+      {
+        "term": "calculus and",
+        "weight": 1.572
+      }
+    ],
+    "label_malocclusion": [
+      {
+        "term": "orthodontic treatment",
+        "weight": 3.3686
+      },
+      {
+        "term": "orthodontic",
+        "weight": 3.1651
+      },
+      {
+        "term": "retainer",
+        "weight": 2.924
+      },
+      {
+        "term": "distal",
+        "weight": 2.2716
+      },
+      {
+        "term": "is in",
+        "weight": 2.1779
+      },
+      {
+        "term": "in",
+        "weight": 2.1296
+      },
+      {
+        "term": "treatment",
+        "weight": 2.0722
+      },
+      {
+        "term": "treatment for",
+        "weight": 2.0607
+      },
+      {
+        "term": "in progress",
+        "weight": 2.0547
+      },
+      {
+        "term": "progress",
+        "weight": 2.0547
+      },
+      {
+        "term": "months",
+        "weight": 2.0177
+      },
+      {
+        "term": "alignment",
+        "weight": 1.9778
+      },
+      {
+        "term": "ongoing",
+        "weight": 1.9701
+      },
+      {
+        "term": "month of",
+        "weight": 1.885
+      },
+      {
+        "term": "patient is",
+        "weight": 1.8315
+      }
+    ],
+    "label_pulpitis": [
+      {
+        "term": "pulp",
+        "weight": 3.1596
+      },
+      {
+        "term": "percussion",
+        "weight": 2.8133
+      },
+      {
+        "term": "pain",
+        "weight": 2.3883
+      },
+      {
+        "term": "cold",
+        "weight": 2.3562
+      },
+      {
+        "term": "root canal",
+        "weight": 2.2028
+      },
+      {
+        "term": "one week",
+        "weight": 2.154
+      },
+      {
+        "term": "canal",
+        "weight": 2.1073
+      },
+      {
+        "term": "root",
+        "weight": 2.1016
+      },
+      {
+        "term": "pulp exposure",
+        "weight": 2.0042
+      },
+      {
+        "term": "week",
+        "weight": 1.9839
+      },
+      {
+        "term": "after",
+        "weight": 1.8454
+      },
+      {
+        "term": "canal treatment",
+        "weight": 1.8334
+      },
+      {
+        "term": "one",
+        "weight": 1.7749
+      },
+      {
+        "term": "exposure",
+        "weight": 1.661
+      },
+      {
+        "term": "tooth",
+        "weight": 1.6589
+      }
+    ],
+    "label_tooth_loss": [
+      {
+        "term": "missing",
+        "weight": 5.7648
+      },
+      {
+        "term": "implant",
+        "weight": 4.6858
+      },
+      {
+        "term": "are missing",
+        "weight": 2.9134
+      },
+      {
+        "term": "is missing",
+        "weight": 2.2768
+      },
+      {
+        "term": "missing with",
+        "weight": 2.2186
+      },
+      {
+        "term": "ridge",
+        "weight": 2.1543
+      },
+      {
+        "term": "alveolar ridge",
+        "weight": 2.1123
+      },
+      {
+        "term": "impression",
+        "weight": 1.8554
+      },
+      {
+        "term": "post implant",
+        "weight": 1.7613
+      },
+      {
+        "term": "gingiva",
+        "weight": 1.7183
+      },
+      {
+        "term": "alveolar",
+        "weight": 1.7152
+      },
+      {
+        "term": "opposing",
+        "weight": 1.6143
+      },
+      {
+        "term": "surgery",
+        "weight": 1.6019
+      },
+      {
+        "term": "requests restoration",
+        "weight": 1.5459
+      },
+      {
+        "term": "opposing teeth",
+        "weight": 1.5211
+      }
+    ],
+    "label_tooth_structure_loss": [
+      {
+        "term": "crown",
+        "weight": 3.8522
+      },
+      {
+        "term": "residual",
+        "weight": 3.8213
+      },
+      {
+        "term": "root",
+        "weight": 3.7953
+      },
+      {
+        "term": "tooth",
+        "weight": 2.5367
+      },
+      {
+        "term": "impression",
+        "weight": 2.4538
+      },
+      {
+        "term": "remnants",
+        "weight": 2.4467
+      },
+      {
+        "term": "root remnants",
+        "weight": 2.4467
+      },
+      {
+        "term": "defect",
+        "weight": 2.3727
+      },
+      {
+        "term": "roots",
+        "weight": 2.0521
+      },
+      {
+        "term": "root with",
+        "weight": 1.935
+      },
+      {
+        "term": "residual roots",
+        "weight": 1.86
+      },
+      {
+        "term": "taking",
+        "weight": 1.7736
+      },
+      {
+        "term": "inlay",
+        "weight": 1.7551
+      },
+      {
+        "term": "retained root",
+        "weight": 1.7491
+      },
+      {
+        "term": "residual root",
+        "weight": 1.7034
+      }
+    ]
+  },
+  "without_examination": {
+    "label_caries": [
+      {
+        "term": "posterior",
+        "weight": 2.1298
+      },
+      {
+        "term": "darkening",
+        "weight": 1.8182
+      },
+      {
+        "term": "months routine",
+        "weight": 1.7102
+      },
+      {
+        "term": "posterior teeth",
+        "weight": 1.6183
+      },
+      {
+        "term": "check",
+        "weight": 1.573
+      },
+      {
+        "term": "discoloration of",
+        "weight": 1.544
+      },
+      {
+        "term": "weeks",
+        "weight": 1.5399
+      },
+      {
+        "term": "cavities",
+        "weight": 1.5352
+      },
+      {
+        "term": "darkening of",
+        "weight": 1.4968
+      },
+      {
+        "term": "treatment requires",
+        "weight": 1.4739
+      },
+      {
+        "term": "cavity",
+        "weight": 1.4542
+      },
+      {
+        "term": "tooth extraction",
+        "weight": 1.4389
+      },
+      {
+        "term": "check up",
+        "weight": 1.425
+      },
+      {
+        "term": "requires",
+        "weight": 1.3874
+      },
+      {
+        "term": "discoloration",
+        "weight": 1.37
+      }
+    ],
+    "label_gingivitis": [
+      {
+        "term": "bleeding",
+        "weight": 3.3685
+      },
+      {
+        "term": "cleaning",
+        "weight": 2.9555
+      },
+      {
+        "term": "several months",
+        "weight": 2.6274
+      },
+      {
+        "term": "brushing",
+        "weight": 2.6148
+      },
+      {
+        "term": "dental cleaning",
+        "weight": 2.3437
+      },
+      {
+        "term": "during",
+        "weight": 2.0993
+      },
+      {
+        "term": "gingival",
+        "weight": 1.9986
+      },
+      {
+        "term": "pain",
+        "weight": 1.921
+      },
+      {
+        "term": "unclean",
+        "weight": 1.8374
+      },
+      {
+        "term": "mobility",
+        "weight": 1.828
+      },
+      {
+        "term": "bleeding during",
+        "weight": 1.8012
+      },
+      {
+        "term": "on",
+        "weight": 1.7935
+      },
+      {
+        "term": "calculus",
+        "weight": 1.7853
+      },
+      {
+        "term": "during brushing",
+        "weight": 1.7507
+      },
+      {
+        "term": "fluoride",
+        "weight": 1.5139
+      }
+    ],
+    "label_malocclusion": [
+      {
+        "term": "orthodontic treatment",
+        "weight": 3.5396
+      },
+      {
+        "term": "orthodontic",
+        "weight": 3.3944
+      },
+      {
+        "term": "retainer",
+        "weight": 3.2053
+      },
+      {
+        "term": "is",
+        "weight": 2.2956
+      },
+      {
+        "term": "alignment",
+        "weight": 2.1625
+      },
+      {
+        "term": "treatment for",
+        "weight": 2.1146
+      },
+      {
+        "term": "treatment",
+        "weight": 2.0176
+      },
+      {
+        "term": "ongoing",
+        "weight": 1.9634
+      },
+      {
+        "term": "months",
+        "weight": 1.922
+      },
+      {
+        "term": "month of",
+        "weight": 1.8945
+      },
+      {
+        "term": "in",
+        "weight": 1.8817
+      },
+      {
+        "term": "progress",
+        "weight": 1.8771
+      },
+      {
+        "term": "in progress",
+        "weight": 1.8771
+      },
+      {
+        "term": "is in",
+        "weight": 1.8327
+      },
+      {
+        "term": "month",
+        "weight": 1.6502
+      }
+    ],
+    "label_pulpitis": [
+      {
+        "term": "canal",
+        "weight": 2.1696
+      },
+      {
+        "term": "root canal",
+        "weight": 2.1696
+      },
+      {
+        "term": "canal treatment",
+        "weight": 2.1485
+      },
+      {
+        "term": "one week",
+        "weight": 1.9631
+      },
+      {
+        "term": "root",
+        "weight": 1.9587
+      },
+      {
+        "term": "after",
+        "weight": 1.8031
+      },
+      {
+        "term": "cavities in",
+        "weight": 1.7508
+      },
+      {
+        "term": "one",
+        "weight": 1.694
+      },
+      {
+        "term": "cavities",
+        "weight": 1.6674
+      },
+      {
+        "term": "week",
+        "weight": 1.6642
+      },
+      {
+        "term": "pain in",
+        "weight": 1.5338
+      },
+      {
+        "term": "tooth",
+        "weight": 1.5301
+      },
+      {
+        "term": "posterior tooth",
+        "weight": 1.5271
+      },
+      {
+        "term": "days",
+        "weight": 1.5033
+      },
+      {
+        "term": "week post",
+        "weight": 1.4778
+      }
+    ],
+    "label_tooth_loss": [
+      {
+        "term": "implant",
+        "weight": 5.6725
+      },
+      {
+        "term": "missing",
+        "weight": 4.526
+      },
+      {
+        "term": "requests restoration",
+        "weight": 3.5767
+      },
+      {
+        "term": "restoration",
+        "weight": 2.8287
+      },
+      {
+        "term": "reports missing",
+        "weight": 2.6861
+      },
+      {
+        "term": "extraction",
+        "weight": 2.5522
+      },
+      {
+        "term": "seeking",
+        "weight": 2.115
+      },
+      {
+        "term": "missing lower",
+        "weight": 2.0708
+      },
+      {
+        "term": "of all",
+        "weight": 1.9923
+      },
+      {
+        "term": "impression",
+        "weight": 1.9048
+      },
+      {
+        "term": "post implant",
+        "weight": 1.8787
+      },
+      {
+        "term": "seeking treatment",
+        "weight": 1.8566
+      },
+      {
+        "term": "several months",
+        "weight": 1.8563
+      },
+      {
+        "term": "dental implant",
+        "weight": 1.7704
+      },
+      {
+        "term": "right",
+        "weight": 1.7015
+      }
+    ],
+    "label_tooth_structure_loss": [
+      {
+        "term": "crown",
+        "weight": 3.0803
+      },
+      {
+        "term": "treatment patient",
+        "weight": 2.5858
+      },
+      {
+        "term": "impression",
+        "weight": 2.5725
+      },
+      {
+        "term": "root",
+        "weight": 2.4174
+      },
+      {
+        "term": "systemic illnesses",
+        "weight": 2.2657
+      },
+      {
+        "term": "illnesses",
+        "weight": 2.1502
+      },
+      {
+        "term": "fractured",
+        "weight": 2.0016
+      },
+      {
+        "term": "canal treatment",
+        "weight": 1.9804
+      },
+      {
+        "term": "teeth misalignment",
+        "weight": 1.9469
+      },
+      {
+        "term": "placement",
+        "weight": 1.9379
+      },
+      {
+        "term": "today no",
+        "weight": 1.8621
+      },
+      {
+        "term": "defect",
+        "weight": 1.8221
+      },
+      {
+        "term": "diabetes or",
+        "weight": 1.6947
+      },
+      {
+        "term": "taking",
+        "weight": 1.6504
+      },
+      {
+        "term": "significant medical",
+        "weight": 1.6453
+      }
+    ]
+  },
+  "only_examination": {
+    "label_caries": [
+      {
+        "term": "dentin",
+        "weight": 3.4565
+      },
+      {
+        "term": "occlusal",
+        "weight": 3.2202
+      },
+      {
+        "term": "36",
+        "weight": 2.847
+      },
+      {
+        "term": "cold",
+        "weight": 2.8252
+      },
+      {
+        "term": "negative",
+        "weight": 2.4887
+      },
+      {
+        "term": "probing",
+        "weight": 2.1805
+      },
+      {
+        "term": "has",
+        "weight": 2.0907
+      },
+      {
+        "term": "percussion",
+        "weight": 2.044
+      },
+      {
+        "term": "17",
+        "weight": 1.8304
+      },
+      {
+        "term": "to",
+        "weight": 1.8192
+      },
+      {
+        "term": "present",
+        "weight": 1.7811
+      },
+      {
+        "term": "fissure",
+        "weight": 1.7746
+      },
+      {
+        "term": "exercises",
+        "weight": 1.6863
+      },
+      {
+        "term": "probe",
+        "weight": 1.6332
+      },
+      {
+        "term": "proximal",
+        "weight": 1.58
+      }
+    ],
+    "label_gingivitis": [
+      {
+        "term": "calculus",
+        "weight": 6.0635
+      },
+      {
+        "term": "gingival",
+        "weight": 3.813
+      },
+      {
+        "term": "pigmentation",
+        "weight": 2.8915
+      },
+      {
+        "term": "bleeding",
+        "weight": 2.6639
+      },
+      {
+        "term": "swelling",
+        "weight": 2.6613
+      },
+      {
+        "term": "calculus and",
+        "weight": 2.5848
+      },
+      {
+        "term": "average with",
+        "weight": 2.3058
+      },
+      {
+        "term": "gingival redness",
+        "weight": 2.1576
+      },
+      {
+        "term": "with",
+        "weight": 2.1186
+      },
+      {
+        "term": "redness",
+        "weight": 2.1068
+      },
+      {
+        "term": "redness and",
+        "weight": 2.0334
+      },
+      {
+        "term": "loss",
+        "weight": 1.9956
+      },
+      {
+        "term": "index",
+        "weight": 1.8438
+      },
+      {
+        "term": "surfaces",
+        "weight": 1.811
+      },
+      {
+        "term": "plaque",
+        "weight": 1.8003
+      }
+    ],
+    "label_malocclusion": [
+      {
+        "term": "retainer",
+        "weight": 2.3761
+      },
+      {
+        "term": "distal",
+        "weight": 2.0081
+      },
+      {
+        "term": "observed",
+        "weight": 1.7057
+      },
+      {
+        "term": "aligned",
+        "weight": 1.6713
+      },
+      {
+        "term": "mandibular",
+        "weight": 1.6563
+      },
+      {
+        "term": "mesial",
+        "weight": 1.5198
+      },
+      {
+        "term": "spacing",
+        "weight": 1.497
+      },
+      {
+        "term": "not",
+        "weight": 1.4722
+      },
+      {
+        "term": "reports",
+        "weight": 1.4683
+      },
+      {
+        "term": "fitting",
+        "weight": 1.4293
+      },
+      {
+        "term": "appliance",
+        "weight": 1.4134
+      },
+      {
+        "term": "aligners",
+        "weight": 1.3942
+      },
+      {
+        "term": "patient",
+        "weight": 1.3623
+      },
+      {
+        "term": "well",
+        "weight": 1.3441
+      },
+      {
+        "term": "adjustments",
+        "weight": 1.3383
+      }
+    ],
+    "label_pulpitis": [
+      {
+        "term": "temporarily",
+        "weight": 4.0697
+      },
+      {
+        "term": "temporarily sealed",
+        "weight": 4.0697
+      },
+      {
+        "term": "sealed",
+        "weight": 3.9963
+      },
+      {
+        "term": "pulp",
+        "weight": 3.5307
+      },
+      {
+        "term": "percussion",
+        "weight": 3.1865
+      },
+      {
+        "term": "are temporarily",
+        "weight": 3.0262
+      },
+      {
+        "term": "temporary",
+        "weight": 2.7099
+      },
+      {
+        "term": "cold",
+        "weight": 2.6835
+      },
+      {
+        "term": "pain",
+        "weight": 2.5861
+      },
+      {
+        "term": "tooth",
+        "weight": 2.5318
+      },
+      {
+        "term": "pulp exposure",
+        "weight": 2.3607
+      },
+      {
+        "term": "exposure",
+        "weight": 2.2346
+      },
+      {
+        "term": "is temporarily",
+        "weight": 2.1902
+      },
+      {
+        "term": "positive",
+        "weight": 1.7509
+      },
+      {
+        "term": "percussion healthy",
+        "weight": 1.5912
+      }
+    ],
+    "label_tooth_loss": [
+      {
+        "term": "missing",
+        "weight": 5.2878
+      },
+      {
+        "term": "are missing",
+        "weight": 3.4734
+      },
+      {
+        "term": "implant",
+        "weight": 2.7334
+      },
+      {
+        "term": "is missing",
+        "weight": 2.6958
+      },
+      {
+        "term": "healing",
+        "weight": 2.6845
+      },
+      {
+        "term": "missing with",
+        "weight": 2.4511
+      },
+      {
+        "term": "no significant",
+        "weight": 2.4357
+      },
+      {
+        "term": "ridge",
+        "weight": 2.3992
+      },
+      {
+        "term": "alveolar ridge",
+        "weight": 2.3655
+      },
+      {
+        "term": "or",
+        "weight": 2.3107
+      },
+      {
+        "term": "gingiva",
+        "weight": 2.2486
+      },
+      {
+        "term": "alveolar",
+        "weight": 1.9359
+      },
+      {
+        "term": "opposing",
+        "weight": 1.8643
+      },
+      {
+        "term": "normal",
+        "weight": 1.7656
+      },
+      {
+        "term": "24",
+        "weight": 1.7487
+      }
+    ],
+    "label_tooth_structure_loss": [
+      {
+        "term": "root",
+        "weight": 4.3387
+      },
+      {
+        "term": "residual",
+        "weight": 4.1027
+      },
+      {
+        "term": "crown",
+        "weight": 3.1777
+      },
+      {
+        "term": "tooth",
+        "weight": 3.0531
+      },
+      {
+        "term": "root remnants",
+        "weight": 2.7822
+      },
+      {
+        "term": "remnants",
+        "weight": 2.7822
+      },
+      {
+        "term": "soft tissue",
+        "weight": 2.202
+      },
+      {
+        "term": "roots",
+        "weight": 2.1886
+      },
+      {
+        "term": "residual roots",
+        "weight": 2.1865
+      },
+      {
+        "term": "no soft",
+        "weight": 2.1301
+      },
+      {
+        "term": "36",
+        "weight": 2.1052
+      },
+      {
+        "term": "defect",
+        "weight": 2.0905
+      },
+      {
+        "term": "negative",
+        "weight": 2.0212
+      },
+      {
+        "term": "tissue",
+        "weight": 1.9814
+      },
+      {
+        "term": "root with",
+        "weight": 1.9772
+      }
+    ]
+  }
+}

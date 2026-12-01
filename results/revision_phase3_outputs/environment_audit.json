@@ -1,0 +1,13 @@
+{
+  "python_version": "3.12.3",
+  "os": "Linux 6.18.33.2-microsoft-standard-WSL2",
+  "pytorch_version": "2.11.0+cu128",
+  "cuda_available": true,
+  "cuda_runtime_version": "12.8",
+  "cudnn_version": 92400,
+  "transformers_version": "5.15.1",
+  "numpy_version": "2.5.1",
+  "pandas_version": "3.0.5",
+  "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_vram_gb": 4.0
+}

@@ -1,0 +1,5 @@
+split,total_visits,malocclusion_any,class_i,class_ii,class_iii,multi_class_overlap_visits
+train,2935,1455,201,1028,267,41
+validation,627,288,41,206,50,9
+test,633,298,40,204,58,4
+ALL,4195,2041,282,1438,375,54

@@ -1,0 +1,19 @@
+{
+  "B": 2000,
+  "seed": 42,
+  "resampling_unit": "patient_id (cluster bootstrap preserving all visits per patient)",
+  "n_test_visits": 633,
+  "n_test_patients": 424,
+  "n_scenarios_evaluated": 7,
+  "n_pairwise_comparisons": 21,
+  "multiplicity_adjustment": "Holm-Bonferroni across all 21 scenario pairs per metric",
+  "zero_positive_resamples_by_label": {
+    "label_caries": 0,
+    "label_gingivitis": 0,
+    "label_malocclusion": 0,
+    "label_pulpitis": 0,
+    "label_tooth_loss": 0,
+    "label_tooth_structure_loss": 0
+  },
+  "rare_label_handling": "If a patient-level bootstrap resample contains 0 positive visits for a label, that label's F1, precision, sensitivity, AUROC, and PR-AUC are treated as undefined (NaN) for that resample and excluded from that label's CI and that resample's macro average."
+}

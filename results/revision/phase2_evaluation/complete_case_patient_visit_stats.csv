@@ -1,0 +1,5 @@
+split,visits,unique_patients,visits_per_patient_mean,visits_per_patient_sd,visits_per_patient_median,visits_per_patient_iqr,visits_per_patient_min,visits_per_patient_max,patients_with_1_visit,patients_with_multi_visits,pct_patients_multi_visit,visits_from_multi_visit_patients
+train,2935,1979,1.4830722587165235,0.7181677199282337,1.0,1.0–2.0,1,5,1245,734,37.08943911066195,1690
+validation,627,424,1.4787735849056605,0.7560769756178657,1.0,1.0–2.0,1,6,273,151,35.613207547169814,354
+test,633,424,1.4929245283018868,0.7899767683463632,1.0,1.0–2.0,1,6,272,152,35.84905660377358,361
+ALL,4195,2827,1.4839051998585073,0.7348415504338377,1.0,1.0–2.0,1,6,1790,1037,36.6819950477538,2405

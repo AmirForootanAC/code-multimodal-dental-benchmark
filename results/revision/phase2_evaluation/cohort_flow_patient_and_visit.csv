@@ -1,0 +1,9 @@
+step,total_visits,total_patients,train_visits,train_patients,validation_visits,validation_patients,test_visits,test_patients
+0. Full patient-level cohort,8775,4800,6129,3360,1330,720,1316,720
+1. Has >=1 intraoral photograph,8772,4799,6126,3359,1330,720,1316,720
+2. Has photograph AND >=1 radiograph,4255,2846,2971,1992,642,427,642,427
+3. Complete-case (+ usable clinical text),4195,2827,2935,1979,627,424,633,424
+Excluded: missing photographs,3,2,3,2,0,0,0,0
+"Excluded: has photo, missing radiograph",4517,2842,3155,1986,688,424,674,432
+"Excluded: has photo+radio, missing clinical text (60-record step)",60,60,36,36,15,15,9,9
+Check: non-null but whitespace-only text among complete-case,0,0,0,0,0,0,0,0
