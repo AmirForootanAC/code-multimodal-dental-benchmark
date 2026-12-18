@@ -14,3 +14,6 @@ venv/
 data/
 labeled_dataset.csv
 *:Zone.Identifier
+
+!src/data/
+!src/data/**
