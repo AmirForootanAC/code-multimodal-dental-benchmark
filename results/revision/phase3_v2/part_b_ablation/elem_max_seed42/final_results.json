@@ -1,0 +1,174 @@
+{
+  "script_version": "revision_phase3_kaggle_v2.py",
+  "seed_before_model_init": true,
+  "num_workers": 2,
+  "run_name": "ablation_elem_max",
+  "modalities": [
+    "photograph",
+    "radiograph",
+    "text"
+  ],
+  "seed": 42,
+  "best_epoch": 28,
+  "best_validation_macro_f1": 0.8297389135280587,
+  "parameter_counts": {
+    "total": 115559242,
+    "trainable": 60076490,
+    "frozen": 55482752
+  },
+  "fusion_input_dim": 896,
+  "validation_default": {
+    "macro_f1": 0.8297389135280587,
+    "micro_f1": 0.89453125,
+    "auroc": 0.9566110525844168,
+    "accuracy": 0.8421052631578947,
+    "per_label": {
+      "label_caries": {
+        "f1": 0.7971014492753623,
+        "precision": 0.873015873015873,
+        "recall": 0.7333333333333333,
+        "auroc": 0.9544927536231884
+      },
+      "label_gingivitis": {
+        "f1": 0.9633507853403142,
+        "precision": 0.968421052631579,
+        "recall": 0.9583333333333334,
+        "auroc": 0.9857383866917765
+      },
+      "label_malocclusion": {
+        "f1": 0.9183673469387755,
+        "precision": 0.9,
+        "recall": 0.9375,
+        "auroc": 0.9758890527695838
+      },
+      "label_pulpitis": {
+        "f1": 0.7428571428571429,
+        "precision": 0.7222222222222222,
+        "recall": 0.7647058823529411,
+        "auroc": 0.9465766634522661
+      },
+      "label_tooth_loss": {
+        "f1": 0.8,
+        "precision": 0.8235294117647058,
+        "recall": 0.7777777777777778,
+        "auroc": 0.9536580915891261
+      },
+      "label_tooth_structure_loss": {
+        "f1": 0.7567567567567568,
+        "precision": 0.8235294117647058,
+        "recall": 0.7,
+        "auroc": 0.9233113673805601
+      }
+    }
+  },
+  "optimized_thresholds": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5999999999999999,
+    0.5
+  ],
+  "test_default": {
+    "macro_f1": 0.7998603343762435,
+    "micro_f1": 0.8923643054277829,
+    "auroc": 0.9524161662690712,
+    "accuracy": 0.8357030015797788,
+    "per_label": {
+      "label_caries": {
+        "f1": 0.7972027972027972,
+        "precision": 0.9193548387096774,
+        "recall": 0.7037037037037037,
+        "auroc": 0.9554034711039541
+      },
+      "label_gingivitis": {
+        "f1": 0.967741935483871,
+        "precision": 0.9574468085106383,
+        "recall": 0.9782608695652174,
+        "auroc": 0.9991963352889175
+      },
+      "label_malocclusion": {
+        "f1": 0.929159802306425,
+        "precision": 0.912621359223301,
+        "recall": 0.9463087248322147,
+        "auroc": 0.9772212761694881
+      },
+      "label_pulpitis": {
+        "f1": 0.8333333333333334,
+        "precision": 0.7894736842105263,
+        "recall": 0.8823529411764706,
+        "auroc": 0.9516841795148777
+      },
+      "label_tooth_loss": {
+        "f1": 0.72,
+        "precision": 0.8181818181818182,
+        "recall": 0.6428571428571429,
+        "auroc": 0.9251475796930342
+      },
+      "label_tooth_structure_loss": {
+        "f1": 0.5517241379310345,
+        "precision": 0.6666666666666666,
+        "recall": 0.47058823529411764,
+        "auroc": 0.9058441558441558
+      }
+    }
+  },
+  "test_optimized": {
+    "macro_f1": 0.8023093139680803,
+    "micro_f1": 0.8931860036832413,
+    "auroc": 0.9524161662690712,
+    "accuracy": 0.8357030015797788,
+    "per_label": {
+      "label_caries": {
+        "f1": 0.7972027972027972,
+        "precision": 0.9193548387096774,
+        "recall": 0.7037037037037037,
+        "auroc": 0.9554034711039541
+      },
+      "label_gingivitis": {
+        "f1": 0.967741935483871,
+        "precision": 0.9574468085106383,
+        "recall": 0.9782608695652174,
+        "auroc": 0.9991963352889175
+      },
+      "label_malocclusion": {
+        "f1": 0.929159802306425,
+        "precision": 0.912621359223301,
+        "recall": 0.9463087248322147,
+        "auroc": 0.9772212761694881
+      },
+      "label_pulpitis": {
+        "f1": 0.8333333333333334,
+        "precision": 0.7894736842105263,
+        "recall": 0.8823529411764706,
+        "auroc": 0.9516841795148777
+      },
+      "label_tooth_loss": {
+        "f1": 0.7346938775510204,
+        "precision": 0.8571428571428571,
+        "recall": 0.6428571428571429,
+        "auroc": 0.9251475796930342
+      },
+      "label_tooth_structure_loss": {
+        "f1": 0.5517241379310345,
+        "precision": 0.6666666666666666,
+        "recall": 0.47058823529411764,
+        "auroc": 0.9058441558441558
+      }
+    }
+  },
+  "test_macro_prauc": 0.8401845057931324,
+  "test_per_label_prauc": {
+    "label_caries": 0.8737641951118987,
+    "label_gingivitis": 0.9957046740882249,
+    "label_malocclusion": 0.9662164227119678,
+    "label_pulpitis": 0.7761547122394485,
+    "label_tooth_loss": 0.7790713604594922,
+    "label_tooth_structure_loss": 0.6501956701477613
+  },
+  "elapsed_seconds": 6391.627147436142,
+  "extra_meta": {
+    "task": "part_b_ablation",
+    "fusion_mode": "elem_max"
+  }
+}

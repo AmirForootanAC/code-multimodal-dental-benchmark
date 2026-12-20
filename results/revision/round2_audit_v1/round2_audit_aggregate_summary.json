@@ -1,0 +1,84 @@
+{
+  "note": "De-identified aggregate summary only; visit IDs and raw clinical text excerpts are omitted.",
+  "r1_2_tooth_loss_residual_audit": {
+    "total_complete_case_visits": 4195,
+    "total_matched_visits": 15,
+    "pos_matched_visits": 3,
+    "neg_matched_visits": 12,
+    "term_counts": {
+      "missing teeth": 12,
+      "missing tooth": 2,
+      "teeth missing": 1
+    },
+    "mechanism_breakdown": {
+      "punctuation_or_hyphen_stripped_within_field": 14,
+      "exact_contiguous_in_sanitized_field": 1
+    },
+    "split_counts": {
+      "train": 15,
+      "validation": 0,
+      "test": 0
+    },
+    "field_counts": {
+      "examination": 15
+    },
+    "gap_tolerant_check_counts": {
+      "tooth_num_is_was_are_missing": {
+        "total_visits": 105,
+        "pos_visits": 53,
+        "neg_visits": 52
+      },
+      "missing_intervening_tooth": {
+        "total_visits": 44,
+        "pos_visits": 41,
+        "neg_visits": 3
+      },
+      "tooth_intervening_missing": {
+        "total_visits": 88,
+        "pos_visits": 38,
+        "neg_visits": 50
+      }
+    }
+  },
+  "r1_3_table_s2_patient_overlap": {
+    "total_visits": 8775,
+    "total_unique_patients": 4800,
+    "included_visits": 4195,
+    "included_unique_patients": 2827,
+    "excluded_visits": 4580,
+    "excluded_unique_patients": 2880,
+    "exact_patients_in_both_included_and_excluded": 907,
+    "only_included_patients": 1920,
+    "only_excluded_patients": 1973,
+    "per_split_overlap": {
+      "train": {
+        "included_visits": 2935,
+        "included_patients": 1979,
+        "excluded_visits": 3194,
+        "excluded_patients": 2009,
+        "overlapping_patients_in_both": 628
+      },
+      "validation": {
+        "included_visits": 627,
+        "included_patients": 424,
+        "excluded_visits": 703,
+        "excluded_patients": 433,
+        "overlapping_patients_in_both": 137
+      },
+      "test": {
+        "included_visits": 633,
+        "included_patients": 424,
+        "excluded_visits": 683,
+        "excluded_patients": 438,
+        "overlapping_patients_in_both": 142
+      }
+    }
+  },
+  "r2_1_radiograph_metadata_summary": {
+    "complete_case_total_radiographs": 7937,
+    "extension_counts": {
+      ".jpg": 7937
+    },
+    "subtype_keyword_hits_in_filenames": {}
+  }
+}
